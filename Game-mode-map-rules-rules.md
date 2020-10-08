@@ -1,3 +1,7 @@
+### **10/7/2020**
+
+>First set of rules and details I came up with.
+
 ### Game mode/Map rules and details
 
 * ### Game Mode
@@ -16,3 +20,7 @@
    * Health Packs
       * Small Health packs are present on the side halls, underground hall and in the main exits from the center of the map (90 seconds cooldown).
       * Large Health pack is present in the center of the map (120 seconds cooldown).
+
+
+***
+
