@@ -21,6 +21,8 @@
       * Small Health packs are present on the side halls, underground hall and in the main exits from the center of the map (90 seconds cooldown).
       * Large Health pack is present in the center of the map (120 seconds cooldown).
 
+![MapDesgin](https://github.com/ErRibeiro/QuakeMultiplayer/blob/main/QwakeMap2D.png)
+
 
 ***
 
