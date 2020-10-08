@@ -1,0 +1,18 @@
+### Game mode/Map rules and details
+
+* ### Game Mode
+   * Capture the Flag
+      * Description - Players need to travel from their spawn to the enemy spawn and grab their flag, to win a point you must bring the enemies flag back to your flag (inside your spawn). If your flag is taken, you must kill the flag holder before returning the flag you stole.
+
+* ### Map Rules/Details
+   * Spawn Protection
+      * After spawning, players will have spawn protection (invincibility) for 5 seconds. Moving will automatically remove your spawn protection.
+  
+   * Weapons/Ammo
+      * Players will spawn with a pistol, however, in the middle of the map there you will be able to pick up a machine gun or a sniper rifle. 
+      * The center of the map is open, collect the weapons at your own risk. 
+      * Players are able to collect ammo on **their original spawn**.
+
+   * Health Packs
+      * Small Health packs are present on the side halls, underground hall and in the main exits from the center of the map(exits facing the spawn).
+      * Large Health pack is present in the center of the map.
