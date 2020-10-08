@@ -11,8 +11,8 @@
    * Weapons/Ammo
       * Players will spawn with a pistol, however, in the middle of the map there you will be able to pick up a machine gun or a sniper rifle. 
       * The center of the map is open, collect the weapons at your own risk. 
-      * Players are able to collect ammo on **their original spawn**.
+      * Players are able to collect ammo on **their original spawn** or by garbing a large ammo box in the center of the map (120 seconds cooldown)
 
    * Health Packs
-      * Small Health packs are present on the side halls, underground hall and in the main exits from the center of the map(exits facing the spawn).
-      * Large Health pack is present in the center of the map.
+      * Small Health packs are present on the side halls, underground hall and in the main exits from the center of the map (90 seconds cooldown).
+      * Large Health pack is present in the center of the map (120 seconds cooldown).
