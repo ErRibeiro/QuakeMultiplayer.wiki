@@ -1,3 +1,7 @@
+### **10/7/2020**
+
+> I decided to give the map a bit of background story.
+
 ### **Background story**
 
 > After being sent to hell, you and your squad appeared at the location you meet your demise. However, the atmosphere seemed a bit different and soon you were getting attacked by a group of soldiers with very familiar uniforms.
