@@ -27,6 +27,18 @@
 ***
 
 
+### **10/14/2020**
+
+
+* Game mode changed to Death match.
+* Map is no longer mirrored and minor changes to layout to better fit player models.
+* Added basic textures.
+* Added ammo packs, health packs and weapons.
+* Added spawn points.
+
+
+
+
 
 
 
