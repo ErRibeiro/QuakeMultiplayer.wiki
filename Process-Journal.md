@@ -36,7 +36,7 @@
 * Added ammo packs, health packs and weapons.
 * Added spawn points.
 
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=4VMpkHzKjoM)](https://youtu.be/_TAY-U9eACg)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=4VMpkHzKjoM)](https://www.youtube.com/watch?v=4VMpkHzKjoM)
 
 
 
