@@ -39,6 +39,28 @@
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=4VMpkHzKjoM)](https://www.youtube.com/watch?v=4VMpkHzKjoM)
 
 
+***
+
+### **** 10/21/2020 
+* Play test went better than I thought and I agreed with what the testers had to say on their reviews of the map. Bellow are the changes.
+1. Left hallway is now wider and more easily navigated.
+2. Bottom hall now has 2 exits (1 previously) 
+3. Added ammo boxes for the special weapons.
+
+Feedback told me that the map was good. All players said they would play again and the overall rating resulted in 9.5 stars
+![](https://lh3.googleusercontent.com/qwVZmkYRn_zyGujVY_gZlfaeropX9TI8mwK52ERdLyH-mWkRhhremyjl7O4t7_UkXKJcPqrmHXa3ZKXPvBir=s0)
+
+I realized some mistakes as we played and as it turns out, they did too. The bottom hall definitely needed a second exit and the left hall was too thin.
+
+**2nd exit from bottom hall. **
+![](https://user-images.githubusercontent.com/71297100/96826741-986d0c80-13f9-11eb-8ac3-cbe63bfbde76.png)
+
+**Wider hall on the left**
+![](https://user-images.githubusercontent.com/71297100/96826812-c5b9ba80-13f9-11eb-88d3-9a56b9a5d3a5.png)
+
+
+
+
 
 
 
