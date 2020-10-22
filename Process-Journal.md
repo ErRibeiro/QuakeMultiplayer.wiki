@@ -52,7 +52,7 @@ Feedback told me that the map was good. All players said they would play again a
 
 I realized some mistakes as we played and as it turns out, they did too. The bottom hall definitely needed a second exit and the left hall was too thin.
 
-**2nd exit from bottom hall. **
+**2nd exit from bottom hall.**
 ![](https://user-images.githubusercontent.com/71297100/96826741-986d0c80-13f9-11eb-8ac3-cbe63bfbde76.png)
 
 **Wider hall on the left**
