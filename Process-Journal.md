@@ -59,6 +59,25 @@ I realized some mistakes as we played and as it turns out, they did too. The bot
 ![](https://user-images.githubusercontent.com/71297100/96826812-c5b9ba80-13f9-11eb-88d3-9a56b9a5d3a5.png)
 
 
+***
+
+### **10/28/2020**
+
+* According to play testing, overall enjoyment went down, however I think that was due to the nature of the two groups.
+* Group one seemed to enjoy fast pace game-play and explosive matches while group two didn't.
+![image](https://user-images.githubusercontent.com/71297100/97524082-cad6b680-1971-11eb-8149-affd9c08ffb8.png)
+
+* Although I expected it to be rated lower, their ratings were actually higher than expected and their criticisms were very interesting.
+
+## **Changes**
+1. Map is now fully textured.
+2. Middle section is less powerful (1 med kit removed)
+3. Side halls are more important (Added armor to side halls)
+
+## **Final Video**
+
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=u5E9DrL2ydM)](https://www.youtube.com/watch?v=u5E9DrL2ydM)
+
 
 
 
