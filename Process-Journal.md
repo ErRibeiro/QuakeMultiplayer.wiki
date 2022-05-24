@@ -76,7 +76,7 @@ I realized some mistakes as we played and as it turns out, they did too. The bot
 
 ## **Final Video**
 
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=u5E9DrL2ydM)](https://youtu.be/bsHVcfbdNf8)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=u5E9DrL2ydM)](https://youtu.be/u5E9DrL2ydM)
 
 
 
